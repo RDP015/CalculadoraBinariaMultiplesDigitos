@@ -1,0 +1,42 @@
+#calculadora{
+    border: solid 2px black;
+    margin: 10px auto;
+    justify-content: center;
+    width: fit-content;
+    background-color: rgba(0, 0, 0, 0.664);border-radius: 10px;
+    box-shadow: 0rem 0rem 3rem rgba(170, 189, 101, 0.726);
+}
+
+#contenedorResultado{
+    margin: 10px auto;
+    text-align: center;
+
+}
+#contenedorResultado input{
+    margin: 10px auto;
+    text-align: center;
+    border: 2px solid black;
+    background-color: rgba(170, 189, 101, 0.726);
+    padding: 10px;
+    border-radius: 10px;
+}
+#contenedorBotones{
+    margin: 20px ;
+    border: solid 2px black;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+#contenedorBotones button{
+   border-radius: 100%;
+   border: solid 3px black;
+   text-align: center;
+   padding: 10px;
+}
+h1{
+    text-align: center;
+    border: 2px solid black;
+    width: fit-content;
+    margin: auto;
+    
+}
